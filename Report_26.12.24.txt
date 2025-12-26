@@ -1,0 +1,901 @@
+
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        13.17.0                                                                        │
+  │ Browser:        Electron 118 (headless)                                                        │
+  │ Node Version:   v20.9.0 (C:\Program Files\nodejs\node.exe)                                     │
+  │ Specs:          25 found (1-getting-started/todo.cy.js, 2-advanced-examples/actions.cy.js, 2-a │
+  │                 dvanced-examples/aliasing.cy.js, 2-advanced-examples/assertions.cy.js, 2-advan │
+  │                 ced-examples/connectors.cy.js, 2-advanced-examples/cookies.cy.js, 2-advanced-e │
+  │                 xamples/cypress_api.cy....)                                                    │
+  │ Searched:       cypress/e2e/**/*.cy.{js,jsx,ts,tsx}                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  1-getting-started/todo.cy.js                                                   (1 of 25)
+
+
+  example to-do app
+    √ displays two todo items by default (1038ms)
+    √ can add new todo items (661ms)
+    √ can check off an item as completed (410ms)
+    with a checked task
+      √ can filter for uncompleted tasks (453ms)
+      √ can filter for completed tasks (475ms)
+      √ can delete all completed tasks (438ms)
+
+
+  6 passing (7s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      6                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     7 seconds                                                                        │
+  │ Spec Ran:     1-getting-started/todo.cy.js                                                     │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/actions.cy.js                                              (2 of 25)
+
+
+  Actions
+    √ .type() - type into a DOM element (4861ms)
+    √ .focus() - focus on a DOM element (299ms)
+    √ .blur() - blur off a DOM element (620ms)
+    √ .clear() - clears an input or textarea element (778ms)
+    √ .submit() - submit a form (600ms)
+    √ .click() - click on a DOM element (2809ms)
+    √ .dblclick() - double click on a DOM element (371ms)
+    √ .rightclick() - right click on a DOM element (353ms)
+    √ .check() - check a checkbox or radio element (1331ms)
+    √ .uncheck() - uncheck a checkbox element (1298ms)
+    √ .select() - select an option in a <select> element (1261ms)
+    √ .scrollIntoView() - scroll an element into view (332ms)
+    √ .trigger() - trigger an event on a DOM element (305ms)
+    √ cy.scrollTo() - scroll the window or element to a position (2296ms)
+
+
+  14 passing (22s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        14                                                                               │
+  │ Passing:      14                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     21 seconds                                                                       │
+  │ Spec Ran:     2-advanced-examples/actions.cy.js                                                │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/aliasing.cy.js                                             (3 of 25)
+
+
+  Aliasing
+    √ .as() - alias a DOM element for later use (798ms)
+    √ .as() - alias a route for later use (1317ms)
+
+
+  2 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     5 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/aliasing.cy.js                                               │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/assertions.cy.js                                           (4 of 25)
+
+
+  Assertions
+    Implicit Assertions
+      √ .should() - make an assertion about the current subject (720ms)
+      √ .and() - chain multiple assertions together (267ms)
+    Explicit Assertions
+      √ expect - make an assertion about a specified subject (204ms)
+      √ pass your own callback function to should() (256ms)
+      √ finds element by class name regex (241ms)
+      √ can throw any error (212ms)
+      √ matches unknown text between two elements (214ms)
+      √ assert - assert shape of an object (196ms)
+      √ retries the should callback until assertions pass (1664ms)
+
+
+  9 passing (8s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        9                                                                                │
+  │ Passing:      9                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     7 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/assertions.cy.js                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/connectors.cy.js                                           (5 of 25)
+
+
+  Connectors
+    √ .each() - iterate over an array of elements (537ms)
+    √ .its() - get properties on the current subject (302ms)
+    √ .invoke() - invoke a function on the current subject (209ms)
+    √ .spread() - spread an array as individual args to callback function (181ms)
+    .then()
+      √ invokes a callback function with the current subject (231ms)
+      √ yields the returned value to the next command (195ms)
+      √ yields the original subject without return (205ms)
+      √ yields the value yielded by the last Cypress command inside (194ms)
+
+
+  8 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        8                                                                                │
+  │ Passing:      8                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     5 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/connectors.cy.js                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/cookies.cy.js                                              (6 of 25)
+
+
+  Cookies
+    √ cy.getCookie() - get a browser cookie (868ms)
+    √ cy.getCookies() - get browser cookies for the current domain (416ms)
+    √ cy.getAllCookies() - get all browser cookies (293ms)
+    √ cy.setCookie() - set a browser cookie (228ms)
+    √ cy.clearCookie() - clear a browser cookie (332ms)
+    √ cy.clearCookies() - clear browser cookies for the current domain (332ms)
+    √ cy.clearAllCookies() - clear all browser cookies (239ms)
+
+
+  7 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        7                                                                                │
+  │ Passing:      7                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     6 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/cookies.cy.js                                                │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/cypress_api.cy.js                                          (7 of 25)
+
+
+  Cypress APIs
+    Cypress.Commands
+      √ .add() - create a custom command (607ms)
+    Cypress.Cookies
+      √ .debug() - enable or disable debugging (287ms)
+    Cypress.arch
+      √ Get CPU architecture name of underlying OS (180ms)
+    Cypress.config()
+      √ Get and set configuration options (214ms)
+    Cypress.dom
+      √ .isHidden() - determine if a DOM element is hidden (204ms)
+    Cypress.env()
+      √ Get environment variables (176ms)
+    Cypress.log
+      √ Control what is printed to the Command Log (190ms)
+    Cypress.platform
+      √ Get underlying OS name (199ms)
+    Cypress.version
+      √ Get current version of Cypress being run (182ms)
+    Cypress.spec
+      √ Get current spec information (186ms)
+
+
+  10 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        10                                                                               │
+  │ Passing:      10                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     6 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/cypress_api.cy.js                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/files.cy.js                                                (8 of 25)
+
+
+  Files
+    √ cy.fixture() - load a fixture (796ms)
+    √ cy.fixture() or require - load a fixture (212ms)
+    √ cy.readFile() - read file contents (210ms)
+    √ cy.writeFile() - write to a file (524ms)
+
+
+  4 passing (5s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        4                                                                                │
+  │ Passing:      4                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     5 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/files.cy.js                                                  │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/location.cy.js                                             (9 of 25)
+
+
+  Location
+    √ cy.hash() - get the current URL hash (650ms)
+    √ cy.location() - get window.location (201ms)
+    √ cy.url() - get the current URL (177ms)
+
+
+  3 passing (4s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     4 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/location.cy.js                                               │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/misc.cy.js                                                (10 of 25)
+
+
+  Misc
+    √ cy.exec() - execute a system command (801ms)
+    √ cy.focused() - get the DOM element that has focus (521ms)
+    √ cy.wrap() - wrap an object (187ms)
+    Cypress.Screenshot
+      √ cy.screenshot() - take a screenshot (2526ms)
+      √ Cypress.Screenshot.defaults() - change default config of screenshots (181ms)
+
+
+  5 passing (8s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        5                                                                                │
+  │ Passing:      5                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     7 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/misc.cy.js                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  C:\Users\ASUSA\Documents\cypress-tests\cypress\screenshots\2-advanced-examples\m    (1000x1816)
+     isc.cy.js\my-image.png                                                                         
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/navigation.cy.js                                          (11 of 25)
+
+
+  Navigation
+    √ cy.go() - go back or forward in the browser's history (1745ms)
+    √ cy.reload() - reload the page (773ms)
+    √ cy.visit() - visit a remote url (636ms)
+
+
+  3 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     6 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/navigation.cy.js                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/network_requests.cy.js                                    (12 of 25)
+
+
+  Network Requests
+    √ cy.request() - make an XHR request (1154ms)
+    √ cy.request() - verify response using BDD syntax (637ms)
+    √ cy.request() with query parameters (409ms)
+    √ cy.request() - pass result to the second request (600ms)
+    √ cy.request() - save response in the shared test context (596ms)
+    √ cy.intercept() - route responses to matching requests (1788ms)
+
+
+  6 passing (9s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      6                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     8 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/network_requests.cy.js                                       │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/querying.cy.js                                            (13 of 25)
+
+
+  Querying
+    √ cy.get() - query DOM elements (672ms)
+    √ cy.contains() - query DOM elements with matching content (372ms)
+    √ .within() - query DOM elements within a specific element (216ms)
+    √ cy.root() - query the root DOM element (195ms)
+    √ best practices - selecting elements (965ms)
+
+
+  5 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        5                                                                                │
+  │ Passing:      5                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     6 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/querying.cy.js                                               │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/spies_stubs_clocks.cy.js                                  (14 of 25)
+
+
+  Spies, Stubs, and Clock
+    √ cy.spy() - wrap a method in a spy (521ms)
+    √ cy.spy() retries until assertions pass (2561ms)
+    √ cy.stub() - create a stub and/or replace a function with stub (186ms)
+    √ cy.clock() - control time in the browser (325ms)
+    √ cy.tick() - move time in the browser (437ms)
+    √ cy.stub() matches depending on arguments (46ms)
+    √ matches call arguments using Sinon matchers (64ms)
+
+
+  7 passing (8s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        7                                                                                │
+  │ Passing:      7                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     7 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/spies_stubs_clocks.cy.js                                     │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/storage.cy.js                                             (15 of 25)
+
+
+  Local Storage / Session Storage
+    √ cy.clearLocalStorage() - clear all data in localStorage for the current origin (1048ms)
+    √ cy.getAllLocalStorage() - get all data in localStorage for all origins (321ms)
+    √ cy.clearAllLocalStorage() - clear all data in localStorage for all origins (312ms)
+    √ cy.getAllSessionStorage() - get all data in sessionStorage for all origins (296ms)
+    √ cy.clearAllSessionStorage() - clear all data in sessionStorage for all origins (319ms)
+
+
+  5 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        5                                                                                │
+  │ Passing:      5                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     5 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/storage.cy.js                                                │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/traversal.cy.js                                           (16 of 25)
+
+
+  Traversal
+    √ .children() - get child DOM elements (799ms)
+    √ .closest() - get closest ancestor DOM element (282ms)
+    √ .eq() - get a DOM element at a specific index (251ms)
+    √ .filter() - get DOM elements that match the selector (225ms)
+    √ .find() - get descendant DOM elements of the selector (259ms)
+    √ .first() - get first DOM element (204ms)
+    √ .last() - get last DOM element (232ms)
+    √ .next() - get next sibling DOM element (212ms)
+    √ .nextAll() - get all next sibling DOM elements (223ms)
+    √ .nextUntil() - get next sibling DOM elements until next el (214ms)
+    √ .not() - remove DOM elements from set of DOM elements (205ms)
+    √ .parent() - get parent DOM element from DOM elements (214ms)
+    √ .parents() - get parent DOM elements from DOM elements (220ms)
+    √ .parentsUntil() - get parent DOM elements from DOM elements until el (252ms)
+    √ .prev() - get previous sibling DOM element (255ms)
+    √ .prevAll() - get all previous sibling DOM elements (219ms)
+    √ .prevUntil() - get all previous sibling DOM elements until el (225ms)
+    √ .siblings() - get all sibling DOM elements (232ms)
+
+
+  18 passing (9s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        18                                                                               │
+  │ Passing:      18                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     8 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/traversal.cy.js                                              │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/utilities.cy.js                                           (17 of 25)
+
+
+  Utilities
+    √ Cypress._ - call a lodash method (873ms)
+    √ Cypress.$ - call a jQuery method (383ms)
+    √ Cypress.Blob - blob utilities and base64 string conversion (581ms)
+    √ Cypress.minimatch - test out glob patterns against strings (194ms)
+    √ Cypress.Promise - instantiate a bluebird promise (1190ms)
+
+
+  5 passing (7s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        5                                                                                │
+  │ Passing:      5                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     6 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/utilities.cy.js                                              │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/viewport.cy.js                                            (18 of 25)
+
+
+  Viewport
+    √ cy.viewport() - set the viewport size and dimension (3595ms)
+
+
+  1 passing (7s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     7 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/viewport.cy.js                                               │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/waiting.cy.js                                             (19 of 25)
+
+
+  Waiting
+    √ cy.wait() - wait for a specific amount of time (5277ms)
+    √ cy.wait() - wait for a specific route (1021ms)
+
+
+  2 passing (10s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     10 seconds                                                                       │
+  │ Spec Ran:     2-advanced-examples/waiting.cy.js                                                │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  2-advanced-examples/window.cy.js                                              (20 of 25)
+
+
+  Window
+    √ cy.window() - get the global window object (538ms)
+    √ cy.document() - get the document object (211ms)
+    √ cy.title() - get the title (164ms)
+
+
+  3 passing (4s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     4 seconds                                                                        │
+  │ Spec Ran:     2-advanced-examples/window.cy.js                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  5-POM/todo_spec.cy.js                                                         (21 of 25)
+
+
+  Todo App
+    √ should add a new todo (968ms)
+    √ should mark the first todo as completed (692ms)
+    √ should clear completed todos (950ms)
+
+
+  3 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     6 seconds                                                                        │
+  │ Spec Ran:     5-POM/todo_spec.cy.js                                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  5-POM/todo_test_spec.cy.js                                                    (22 of 25)
+
+
+  Todo App
+    √ Add 2 items - by AG (1239ms)
+
+
+  1 passing (5s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     4 seconds                                                                        │
+  │ Spec Ran:     5-POM/todo_test_spec.cy.js                                                       │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  4-Testing-Pyramid/1-UI-Spitze/todo.cy.js                                      (23 of 25)
+
+
+  example to-do app
+    √ displays two todo items by default (640ms)
+    √ can add new todo items (506ms)
+    √ can check off an item as completed (360ms)
+    with a checked task
+      √ can filter for uncompleted tasks (439ms)
+      √ can filter for completed tasks (434ms)
+      √ can delete all completed tasks (431ms)
+
+
+  6 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      6                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     6 seconds                                                                        │
+  │ Spec Ran:     4-Testing-Pyramid/1-UI-Spitze/todo.cy.js                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  4-Testing-Pyramid/2-Integration-Mitte/network_requests.cy.js                  (24 of 25)
+
+
+  Network Requests
+    √ cy.request() - make an XHR request (980ms)
+    √ cy.request() - verify response using BDD syntax (587ms)
+    √ cy.request() with query parameters (377ms)
+    √ cy.request() - pass result to the second request (590ms)
+    √ cy.request() - save response in the shared test context (762ms)
+    √ cy.intercept() - route responses to matching requests (1361ms)
+
+
+  6 passing (8s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      6                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     8 seconds                                                                        │
+  │ Spec Ran:     4-Testing-Pyramid/2-Integration-Mitte/network_requests.cy.js                     │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  4-Testing-Pyramid/3-Unit-Basis/Eigene_Funktion_Objekt_Array_Chai_BDD          (25 of 25)
+            .cy.js                                                                                  
+
+
+  Waiting
+    √ cy.wait() - wait for a specific amount of time (1051ms)
+    √ Eigene Tests zu Chai BDD Api (328ms)
+
+
+  2 passing (5s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     4 seconds                                                                        │
+  │ Spec Ran:     4-Testing-Pyramid/3-Unit-Basis/Eigene_Funktion_Objekt_Array_Chai_BDD.cy.js       │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ √  1-getting-started/todo.cy.js             00:07        6        6        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/actions.cy.js        00:21       14       14        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/aliasing.cy.js       00:05        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/assertions.cy.j      00:07        9        9        -        -        - │
+  │    s                                                                                           │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/connectors.cy.j      00:05        8        8        -        -        - │
+  │    s                                                                                           │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/cookies.cy.js        00:06        7        7        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/cypress_api.cy.      00:06       10       10        -        -        - │
+  │    js                                                                                          │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/files.cy.js          00:05        4        4        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/location.cy.js       00:04        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/misc.cy.js           00:07        5        5        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/navigation.cy.j      00:06        3        3        -        -        - │
+  │    s                                                                                           │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/network_request      00:08        6        6        -        -        - │
+  │    s.cy.js                                                                                     │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/querying.cy.js       00:06        5        5        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/spies_stubs_clo      00:07        7        7        -        -        - │
+  │    cks.cy.js                                                                                   │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/storage.cy.js        00:05        5        5        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/traversal.cy.js      00:08       18       18        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/utilities.cy.js      00:06        5        5        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/viewport.cy.js       00:07        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/waiting.cy.js        00:10        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  2-advanced-examples/window.cy.js         00:04        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  5-POM/todo_spec.cy.js                    00:06        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  5-POM/todo_test_spec.cy.js               00:04        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  4-Testing-Pyramid/1-UI-Spitze/todo.      00:06        6        6        -        -        - │
+  │    cy.js                                                                                       │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  4-Testing-Pyramid/2-Integration-Mit      00:08        6        6        -        -        - │
+  │    te/network_requests.cy.js                                                                   │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  4-Testing-Pyramid/3-Unit-Basis/Eige      00:04        2        2        -        -        - │
+  │    ne_Funktion_Objekt_Array_Chai_BDD.c                                                         │
+  │    y.js                                                                                        │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    √  All specs passed!                        03:00      141      141        -        -        -  
+
